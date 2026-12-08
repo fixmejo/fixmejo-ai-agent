@@ -11,8 +11,8 @@
 ![Languages](https://img.shields.io/badge/Languages-All-16A34A?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge)
 
-**Created by FixMeJo Recruitment and Employment Company, India**
-**Founder and CEO: Yashwanthan MJ**
+Created by Fixmejo / Softwo 
+Founder and CEO: Yashwanthan MJ
 
 </div>
 
@@ -291,10 +291,13 @@ Reply in the user's language.
 
 ## About the creator
 
-**Created by FixMeJo Recruitment and Employment Company, India**
+**Created by Fixmejo / Softwo
 
 **Founder and CEO:** Yashwanthan MJ
 
-FixMeJo is a job placement and HR recruitment company in India that helps job seekers find work and helps employers hire faster. These agents are the AI tools we use and now share with everyone.
+Fixmejo is a job placement and HR recruitment company in India that helps job seekers find work and helps employers hire faster. These agents are the AI tools we use and now share with everyone.
 
 Found a problem or have an idea? Open an **Issue** or a **Pull request** on this repository.
+
+Softwo A Fixmejo Company
+<img width="2969" height="857" alt="1000330614" src="https://github.com/user-attachments/assets/1c2faac9-0066-4dfb-8653-66e02eaaa255" />
